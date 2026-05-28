@@ -1,0 +1,14 @@
+/Users/shyamajay/ConsoleAppTechCrew/ConsoleAppTechCrew/bin/Debug/net10.0/ConsoleAppTechCrew
+/Users/shyamajay/ConsoleAppTechCrew/ConsoleAppTechCrew/bin/Debug/net10.0/ConsoleAppTechCrew.deps.json
+/Users/shyamajay/ConsoleAppTechCrew/ConsoleAppTechCrew/bin/Debug/net10.0/ConsoleAppTechCrew.runtimeconfig.json
+/Users/shyamajay/ConsoleAppTechCrew/ConsoleAppTechCrew/bin/Debug/net10.0/ConsoleAppTechCrew.dll
+/Users/shyamajay/ConsoleAppTechCrew/ConsoleAppTechCrew/bin/Debug/net10.0/ConsoleAppTechCrew.pdb
+/Users/shyamajay/ConsoleAppTechCrew/ConsoleAppTechCrew/obj/Debug/net10.0/ConsoleAppTechCrew.GeneratedMSBuildEditorConfig.editorconfig
+/Users/shyamajay/ConsoleAppTechCrew/ConsoleAppTechCrew/obj/Debug/net10.0/ConsoleAppTechCrew.AssemblyInfoInputs.cache
+/Users/shyamajay/ConsoleAppTechCrew/ConsoleAppTechCrew/obj/Debug/net10.0/ConsoleAppTechCrew.AssemblyInfo.cs
+/Users/shyamajay/ConsoleAppTechCrew/ConsoleAppTechCrew/obj/Debug/net10.0/ConsoleAppTechCrew.csproj.CoreCompileInputs.cache
+/Users/shyamajay/ConsoleAppTechCrew/ConsoleAppTechCrew/obj/Debug/net10.0/ConsoleAppTechCrew.dll
+/Users/shyamajay/ConsoleAppTechCrew/ConsoleAppTechCrew/obj/Debug/net10.0/refint/ConsoleAppTechCrew.dll
+/Users/shyamajay/ConsoleAppTechCrew/ConsoleAppTechCrew/obj/Debug/net10.0/ConsoleAppTechCrew.pdb
+/Users/shyamajay/ConsoleAppTechCrew/ConsoleAppTechCrew/obj/Debug/net10.0/ConsoleAppTechCrew.genruntimeconfig.cache
+/Users/shyamajay/ConsoleAppTechCrew/ConsoleAppTechCrew/obj/Debug/net10.0/ref/ConsoleAppTechCrew.dll
